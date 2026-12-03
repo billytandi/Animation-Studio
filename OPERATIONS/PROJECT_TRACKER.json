@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1.0",
+  "studio": "ANIMATION_STUDIO",
+  "last_updated": "2026-12-02T22:25:00+07:00",
+  "id_convention": "PRJ-YYYY-NNN",
+  "next_project_number": 1,
+  "allowed_statuses": [
+    "proposed",
+    "approved",
+    "in_production",
+    "qa_review",
+    "completed",
+    "on_hold",
+    "archived"
+  ],
+  "projects": []
+}

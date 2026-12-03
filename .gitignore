@@ -1,0 +1,32 @@
+# Operating System & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Secrets & Environment Variables (Never commit credentials)
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*credentials*.json
+*secret*.json
+
+# Temporary & Cache Files
+tmp/
+temp/
+.cache/
+*.tmp
+*.bak
+*.log
+
+# Python / Node Runtime Caches (if local tooling is added later)
+__pycache__/
+*.pyc
+node_modules/
+
+# Large Local Media / Render Scratch (track intentionally only when approved)
+PROJECTS/*/renders/scratch/

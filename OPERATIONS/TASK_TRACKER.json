@@ -1,0 +1,255 @@
+{
+  "schema_version": "0.1.0",
+  "studio": "ANIMATION_STUDIO",
+  "last_updated": "2026-12-03T12:10:00+07:00",
+  "id_convention": "TSK-YYYY-NNN",
+  "next_task_number": 12,
+  "allowed_statuses": [
+    "pending",
+    "in_progress",
+    "blocked",
+    "in_review",
+    "completed",
+    "cancelled"
+  ],
+  "tasks": [
+    {
+      "task_id": "TSK-2026-001",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Establish ANIMATION_STUDIO foundational directory structure, governance docs, and operational trackers",
+      "assigned_agent": null,
+      "owner_note": "Executed during initial studio bootstrap before custom agents are authored.",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "deliverables": [
+        "AGENTS.md",
+        "STUDIO_KNOWLEDGE/STUDIO_CHARTER.md",
+        "STUDIO_KNOWLEDGE/AGENT_REGISTRY.md",
+        "STUDIO_KNOWLEDGE/PRODUCTION_STANDARDS.md",
+        "OPERATIONS/PROJECT_TRACKER.json",
+        "OPERATIONS/TASK_TRACKER.json",
+        "OPERATIONS/DECISION_LOG.md",
+        "OPERATIONS/EXPENSE_LOG.csv",
+        "REPORTS/DAILY/",
+        ".agents/agents/"
+      ],
+      "notes": "Foundational structure only; specialist agent prompts intentionally deferred."
+    },
+    {
+      "task_id": "TSK-2026-002",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Author and verify Brian primary custom agent configuration (.agents/agents/brian.md)",
+      "assigned_agent": null,
+      "owner_note": "Phase 2 config implemented and smoke test BRIAN-SMOKE-TEST-001 ran with PASS WITH LIMITATIONS; awaiting fresh-session profile & platform sandbox verification by Executive Producer.",
+      "status": "in_review",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        ".agents/agents/brian.md",
+        "STUDIO_KNOWLEDGE/AGENT_REGISTRY.md",
+        "OPERATIONS/DECISION_LOG.md",
+        "OPERATIONS/TASK_TRACKER.json",
+        "REPORTS/DAILY/BRIAN_SMOKE_TEST.md"
+      ],
+      "notes": "Configured with mainAgent: true, subagent: false, model: inherit, commandExecutionPolicy: sandbox, and 12 verified native tools. Active test session exposed 18 tools; Tested remains false until Executive Producer verifies a fresh session launched directly as brian plus platform settings."
+    },
+    {
+      "task_id": "TSK-2026-003",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Author and smoke-test the 6 specialist subagent definitions in .agents/agents/ (Phase 3)",
+      "assigned_agent": null,
+      "owner_note": "Deferred beyond Phase 2 per Executive Producer directive; awaiting Phase 3 authorization.",
+      "status": "pending",
+      "priority": "high",
+      "requires_ep_approval": true,
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-02",
+      "deliverables": [
+        ".agents/agents/content-strategist.md",
+        ".agents/agents/scriptwriter.md",
+        ".agents/agents/visual-scriptwriter.md",
+        ".agents/agents/animation-producer.md",
+        ".agents/agents/audio-video-editor.md",
+        ".agents/agents/qa-specialist.md"
+      ],
+      "notes": "Do not create specialist agents until Executive Producer authorizes Phase 3. All specialists must set mainAgent: false, subagent: true, model: inherit, and verified exact tools."
+    },
+    {
+      "task_id": "TSK-2026-004",
+      "project_id": null,
+      "scope": "studio_strategy",
+      "title": "Formalize, review, and synchronize ANIMATION_STUDIO channel strategy (STUDIO_CHARTER.md v0.3.0 & CHANNEL_STRATEGY.md v0.2.1)",
+      "assigned_agent": null,
+      "owner_note": "Phase 2.5 strategy formalized, reviewed by Executive Producer, updated to v0.2.0/v0.3.0, and deduplicated to v0.2.1 during Phase 2 closure.",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-02",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        "STUDIO_KNOWLEDGE/STUDIO_CHARTER.md",
+        "STUDIO_KNOWLEDGE/CHANNEL_STRATEGY.md",
+        "OPERATIONS/DECISION_LOG.md",
+        "OPERATIONS/TASK_TRACKER.json"
+      ],
+      "notes": "Strategic direction approved by Executive Producer (DEC-2026-006 + 2026-12-03 addendum). Pillar weights (50/25/15/10), short-form-first format, and English market response remain experimental hypotheses. Channel is not launched or monetized."
+    },
+    {
+      "task_id": "TSK-2026-005",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Execute Brian smoke test (BRIAN-SMOKE-TEST-001) and Phase 2 closure documentation synchronization",
+      "assigned_agent": null,
+      "owner_note": "Executed under Executive Producer Phase 2 Closure authorization.",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        "REPORTS/DAILY/BRIAN_SMOKE_TEST.md",
+        "STUDIO_KNOWLEDGE/PRODUCTION_STANDARDS.md",
+        "STUDIO_KNOWLEDGE/CHANNEL_STRATEGY.md",
+        "OPERATIONS/DECISION_LOG.md",
+        "OPERATIONS/TASK_TRACKER.json"
+      ],
+      "notes": "Synchronized PRODUCTION_STANDARDS.md (v0.2.0), CHANNEL_STRATEGY.md (v0.2.1), and DECISION_LOG.md (v0.3.0 with DEC-2026-002/006 addenda and DEC-2026-007). TSK-2026-002 stays in_review pending EP fresh-session verification."
+    },
+    {
+      "task_id": "TSK-2026-006",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Create Content Strategist (.agents/agents/content_strategist.md) and execute controlled delegation test",
+      "assigned_agent": "brian",
+      "owner_note": "Authorized by Executive Producer as single-specialist Phase 3 rollout (Content Strategist only).",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        ".agents/agents/content_strategist.md",
+        "STUDIO_KNOWLEDGE/AGENT_REGISTRY.md",
+        "OPERATIONS/TASK_TRACKER.json"
+      ],
+      "notes": "Config authored with model: inherit, mainAgent: false, subagent: true, commandExecutionPolicy: sandbox, and minimal tools (read_file, write_file, search_web). Fresh-session retest PASSED: invoke_subagent(TypeName='content-strategist', Model='inherit') launched conversationId d2603895-1859-4396-8a22-c496e7a54b11 and returned complete 7-part evaluation of car differential topic (weighted score 4.60/5.00, verified search_web sources, clear fact/hypothesis separation). Handoff review: accepted. AGENT_REGISTRY.md updated to operational / tested=true."
+    },
+    {
+      "task_id": "TSK-2026-007",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Execute Content Strategist consistency validation across 3 automotive engineering topics (ABS, Turbocharger, CVT)",
+      "assigned_agent": "content-strategist",
+      "owner_note": "Authorized by Executive Producer as controlled Phase 3 consistency validation (no new specialists or projects created).",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        "OPERATIONS/TASK_TRACKER.json"
+      ],
+      "notes": "3 independent invoke_subagent calls (Model='inherit') succeeded: Topic A ABS (30c51b84-8e1a-4056-9f2d-43d0799ae53e, score 4.65/5.00), Topic B Turbocharger (904f40aa-f0d1-46c2-b44d-8b88b2c6aef4, score 4.65/5.00), Topic C CVT (87f1b2f0-1ae0-46c3-9dd1-d93bf51c4bf0, score 4.30/5.00). PASSED consistency validation with minor editorial notes: all 3 used Research Quality=4/5 honestly due to search_web redirect-URL limitation, accurate math, solid trade-off explanations; minor weaknesses noted in uniform Feasibility=3/5 clustering and short-form scope density."
+    },
+    {
+      "task_id": "TSK-2026-008",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Create Scriptwriter (.agents/agents/scriptwriter.md) and execute Content Strategist -> Scriptwriter handoff test",
+      "assigned_agent": "brian",
+      "owner_note": "Authorized by Executive Producer as Phase 3 Specialist 2 creation and handoff test (Scriptwriter only).",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        ".agents/agents/scriptwriter.md",
+        "STUDIO_KNOWLEDGE/AGENT_REGISTRY.md",
+        "OPERATIONS/TASK_TRACKER.json"
+      ],
+      "notes": "Scriptwriter config authored with model: inherit, mainAgent: false, subagent: true, commandExecutionPolicy: sandbox, and minimal tools (read_file, write_file, edit_file). Sequential handoff test PASSED: Handoff A content-strategist (e9c1a2b6-5860-465d-a061-32c06344e075) delivered verified Car Differential brief; Handoff B scriptwriter (71b93609-1352-4803-8764-57e66a139dce) delivered complete 11-section expressive TTS-aware script with separated performance metadata and accurate torque/physics guardrails (and self-corrected its Section 3 word count from 147 to 151). Minor polish notes logged (slight article compression in SEG-05/06/07 and 62.1s slightly over 60s target with full 5.2s pauses). AGENT_REGISTRY.md updated to operational / tested=true."
+    },
+    {
+      "task_id": "TSK-2026-009",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Create Visual Scriptwriter (.agents/agents/visual_scriptwriter.md) and execute Car Differential handoff test",
+      "assigned_agent": "brian",
+      "owner_note": "Authorized by Executive Producer as Phase 3 Specialist 3 creation and handoff test (Visual Scriptwriter only).",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        ".agents/agents/visual_scriptwriter.md",
+        "STUDIO_KNOWLEDGE/AGENT_REGISTRY.md",
+        "OPERATIONS/TASK_TRACKER.json",
+        "REPORTS/DAILY/VISUAL_SCRIPTWRITER_HANDOFF_TEST.md"
+      ],
+      "notes": "Visual Scriptwriter config authored (.agents/agents/visual_scriptwriter.md) with name: visual-scriptwriter, model: inherit, mainAgent: false, subagent: true, commandExecutionPolicy: sandbox, and minimal tools (read_file, write_file, edit_file). Initial same-session invocation was blocked pending discovery refresh; fresh-session retest PASSED: invoke_subagent(TypeName='visual-scriptwriter', Model='inherit') launched conversationId c4a66f3f-f9da-4cae-ad83-d1bf0ec8a1f9 and delivered complete 10-section, 13-shot Car Differential visual blueprint preserving SEG-01..SEG-09 verbatim, accurate dual-axis differential kinematics (pinion/ring mesh + straight 0-spin vs cornering CCW vs ice CW pin-spin signs), provisional timing (62.1s), realistic Remotion vs external 3D separation, and 12/12 Quality Gate PASS. Handoff review: accepted (with minor production advisory notes on 3D asset cost vs 2.5D fallback and mobile marker size). AGENT_REGISTRY.md updated to operational / tested=true."
+    },
+    {
+      "task_id": "TSK-2026-010",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Install full Remotion + Three.js package suite inside ANIMATION_STUDIO/remotion/",
+      "assigned_agent": "brian",
+      "owner_note": "Approved by Executive Producer (DEC-2026-009: 1-person studio, Remotion Free License, isolated remotion/ folder). Packages installed, CLI 2D/3D renders passed, visual pixel inspection of 2D/3D stills passed via read_file, and Remotion Studio Preview server/bundle passed (Built in 3642ms).",
+      "status": "completed",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        "remotion/package.json",
+        "remotion/package-lock.json",
+        "remotion/tsconfig.json",
+        "remotion/remotion.config.ts",
+        "remotion/src/index.ts",
+        "remotion/src/Root.tsx",
+        "remotion/src/SmokeTest2D.tsx",
+        "remotion/src/SmokeTest3D.tsx",
+        "REPORTS/DAILY/REMOTION_INSTALLATION_SMOKE_TEST.md",
+        "OPERATIONS/DECISION_LOG.md",
+        "OPERATIONS/TASK_TRACKER.json"
+      ],
+      "notes": "Packages installed cleanly (remotion/@remotion/* 4.0.548, three 0.187.0, @react-three/fiber 9.8.2, react/react-dom 19.3.1, typescript 7.0.2; npx remotion versions passed). SmokeTest2D & SmokeTest3D headless renders passed (ffprobe verified h264 360x640 30fps 60 frames). Final acceptance completed by Brian: (1) visual pixel inspection via read_file confirmed smoke-test-2d-frame30.png (blue rounded square, white border, green progress bar) and smoke-test-3d-frame30.png (shaded 3D orange cube via ThreeCanvas/ANGLE, non-blank); (2) npx remotion studio src/index.ts --port 3123 --no-open started server and built bundle cleanly in 3642ms (cross-shell loopback HTTP blocked by sandbox; daemon stopped cleanly). EXPENSE_LOG.csv untouched ($0 Free License)."
+    },
+    {
+      "task_id": "TSK-2026-011",
+      "project_id": null,
+      "scope": "studio_foundation",
+      "title": "Execute staged Remotion Readiness Test (Stage R1 to R5) per REMOTION_READINESS_TEST_PLAN.md",
+      "assigned_agent": "brian",
+      "owner_note": "Approved by Executive Producer with strict execution gates and minimum 3 GB free RAM gate before heavier 1080x1920 tests. Starting Stage R1 only.",
+      "status": "in_progress",
+      "priority": "high",
+      "requires_ep_approval": false,
+      "created_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "deliverables": [
+        "REPORTS/DAILY/REMOTION_READINESS_TEST_PLAN.md",
+        "OPERATIONS/TASK_TRACKER.json",
+        "remotion/src/readiness/tokens.ts",
+        "remotion/src/readiness/components/ShortsSafeZoneGuide.tsx",
+        "remotion/src/readiness/components/MechanicalCalloutBadge.tsx",
+        "remotion/src/readiness/components/ConcentricTurnArcs.tsx",
+        "remotion/src/readiness/StageR1_2DSchematic.tsx",
+        "remotion/src/Root.tsx",
+        "remotion/out/readiness/r1-2d-540x960.mp4",
+        "remotion/out/readiness/r1-2d-540x960-frame95.png"
+      ],
+      "notes": "Stage R1a (ReadinessR1-540) PASSED with EP-approved BypassSandbox: true (pre-run free RAM 4.08 GB / 15.71 GB). Fixed composition ID underscore -> hyphen in Root.tsx (ReadinessR1-540, ReadinessR1-1080). Output: r1-2d-540x960.mp4 (260,575 B, 17.47s render, ffprobe h264 540x960 30fps 120 frames 4.00s 515556 bps) + r1-2d-540x960-frame95.png (297,560 B). Visual inspection via read_file PASSED (all elements inside safe zone, minor badge-over-arc overlap noted). Stopped for EP evaluation before Stage R1b (1080x1920)."
+    }
+  ]
+}
